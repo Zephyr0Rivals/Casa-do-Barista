@@ -201,9 +201,9 @@
                      Total de Clientes:
                      <strong>
                         {{ $listaCliente->count()}}
-                     </strong>
-                    </div>
-                    <ul class="pagination pagination-sm m-0 float-end">
+                     </strong>                     </div>
+                   
+                     <ul class="pagination pagination-sm m-0 float-end">
                       <li class="page-item disabled">
                         <a class="page-link" href="#" aria-label="Previous"> &laquo; </a>
                       </li>

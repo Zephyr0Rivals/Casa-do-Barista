@@ -3,7 +3,6 @@
 namespace App\Models;
 
 use App\Models\Depoimento;
-use App\Models\Venda;
 use illuminate\Database\Eloquent\Model;
 
 class Cliente extends Model{
@@ -27,10 +26,6 @@ class Cliente extends Model{
 
     public function ClienteDepoimento(){
         return $this->hasMany(Depoimento::class, 'id_cliente', 'id_cliente');
-    }
-    // UM CLIENTE PODE TER MUITAS VENDAS 
-    public function ClienteVenda(){
-        return $this->hasMany(Venda::class, 'id_cliente', 'id_cliente');
     }
 
 

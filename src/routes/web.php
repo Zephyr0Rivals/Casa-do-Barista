@@ -63,5 +63,4 @@ Route::get('/admin/depoimento', [DepoimentoController::class, 'index'])->name('a
 Route::get('/admin/linhatempo', [LinhaTempoController::class, 'index'])->name('admin.linhadotempo.index');
 Route::get('/admin/newsletter', [NewsletterController::class, 'index'])->name('admin.newsletter.index');
 Route::get('/admin/vendas/cliente', [ClienteController::class, 'index'])->name('admin.vendas.cliente.index');
-// Route::get('/admin/vendas/venda', [VendaController::class, 'index'])->name('admin.vendas.venda.index');
 Route::get('/admin/produtos/categoria', [CategoriaController::class, 'index'])->name('admin.produtos.categoria.index');
