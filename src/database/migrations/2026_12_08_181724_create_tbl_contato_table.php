@@ -18,7 +18,7 @@ return new class extends Migration
             $table->string('telefone_contato', 14);
             $table->string('assunto_contato', 7);
             $table->text('mensagem_contato');
-            $table->string('status_contato', 80);
+            $table->string('status_contato', 10);
             $table->dateTime('data_criacao_contato')->useCurrent();
             $table->dateTime('data_atualizacao_contato')->useCurrentOnUpdate()->useCurrent();
         });

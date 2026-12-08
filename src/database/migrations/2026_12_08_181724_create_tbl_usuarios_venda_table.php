@@ -15,8 +15,8 @@ return new class extends Migration
             $table->integer('id_usuarios_venda', true);
             $table->integer('id_usuario')->index('fk_usuarios_venda_usuario');
             $table->integer('id_venda')->index('fk_usuarios_venda_venda');
-            $table->dateTime('data_criacao_depoimento')->useCurrent();
-            $table->dateTime('data_atualizacao_cliente')->useCurrentOnUpdate()->useCurrent();
+            $table->dateTime('data_criacao_usuarios_venda')->useCurrent();
+            $table->dateTime('data_atualizacao_usuarios_venda')->useCurrentOnUpdate()->useCurrent();
         });
     }
 
