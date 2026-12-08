@@ -6,6 +6,16 @@ use App\Models\Depoimento;
 use App\Models\Venda;
 use illuminate\Database\Eloquent\Model;
 
+// Classe do Laravel que permite autenticar um usuário
+use Illuminate\Foundation\Auth\User as Authenticable;
+
+// Trait do Sanctum que permite gerar e gerenciar tokens de API
+use Laravel\Sanctum\HasApiTokens;
+
+class Cliente extends Authenticable{
+    
+}
+
 class Cliente extends Model{
 
     protected $table = 'tbl_cliente';
