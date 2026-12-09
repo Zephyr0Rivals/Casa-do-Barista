@@ -13,12 +13,14 @@ return new class extends Migration
     {
         Schema::create('tbl_venda', function (Blueprint $table) {
             $table->integer('id_venda', true);
-            $table->dateTime('data_hora_venda')->useCurrent();
+            $table->dateTime('data_hora_venda');
             $table->double('valor_total_venda');
-            $table->string('forma_pagamento_venda', 10);
-            $table->integer('id_cliente')->index('fk_venda_cliente');
+            $table->string('forma_pagamento_venda', 10)->nullable();
+            $table->integer('id_cliente')->nullable()->index('fk_venda_cliente');
+            $table->integer('id_local')->nullable()->index('fk_venda_local');
+            $table->string('origem_venda', 10)->default('DASHBOARD');
             $table->string('status_venda', 12)->default('EM ANDAMENTO');
-            $table->string('observacao_venda', 100);
+            $table->string('observacao_venda', 100)->nullable();
             $table->dateTime('data_criacao_venda')->useCurrent();
             $table->dateTime('data_atualizacao_venda')->useCurrentOnUpdate()->useCurrent();
         });

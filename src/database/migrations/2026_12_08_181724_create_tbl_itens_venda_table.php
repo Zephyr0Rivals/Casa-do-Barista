@@ -18,7 +18,7 @@ return new class extends Migration
             $table->double('qtde_itens_venda');
             $table->double('valor_unit_itens_venda');
             $table->double('subtotal_itens_venda');
-            $table->string('status_itens_venda', 10);
+            $table->string('status_itens_venda', 10)->default('CONFIRMADO');
             $table->dateTime('data_criacao_itens_venda')->useCurrent();
             $table->dateTime('data_atualizacao_itens_venda')->useCurrentOnUpdate()->useCurrent();
         });

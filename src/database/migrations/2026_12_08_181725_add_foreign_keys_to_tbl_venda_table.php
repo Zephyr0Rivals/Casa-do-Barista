@@ -13,6 +13,7 @@ return new class extends Migration
     {
         Schema::table('tbl_venda', function (Blueprint $table) {
             $table->foreign(['id_cliente'], 'fk_venda_cliente')->references(['id_cliente'])->on('tbl_cliente')->onUpdate('no action')->onDelete('no action');
+            $table->foreign(['id_local'], 'fk_venda_local')->references(['id_local'])->on('tbl_local')->onUpdate('no action')->onDelete('no action');
         });
     }
 
@@ -23,6 +24,7 @@ return new class extends Migration
     {
         Schema::table('tbl_venda', function (Blueprint $table) {
             $table->dropForeign('fk_venda_cliente');
+            $table->dropForeign('fk_venda_local');
         });
     }
 };

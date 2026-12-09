@@ -14,12 +14,12 @@ return new class extends Migration
         Schema::create('tbl_cliente', function (Blueprint $table) {
             $table->integer('id_cliente', true);
             $table->string('nome_cliente', 50);
-            $table->string('email_cliente', 80);
+            $table->string('email_cliente', 80)->unique('email_cliente');
             $table->string('senha_cliente');
             $table->string('foto_cliente', 65);
             $table->string('status_cliente', 10);
             $table->dateTime('data_criacao_cliente')->useCurrent();
-            $table->dateTime('data_atualizacao_produto')->useCurrentOnUpdate()->useCurrent();
+            $table->dateTime('data_atualizacao_cliente')->useCurrentOnUpdate()->useCurrent();
         });
     }
 

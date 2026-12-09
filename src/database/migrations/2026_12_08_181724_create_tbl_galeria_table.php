@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('tbl_galeria', function (Blueprint $table) {
             $table->integer('id_galeria', true);
-            $table->string('nome_galeria', 80);
+            $table->string('nome_galeria', 50);
             $table->string('imagem_galeria', 65);
             $table->string('status_galeria', 10);
             $table->dateTime('data_criacao_galeria')->useCurrent();
