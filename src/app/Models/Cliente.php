@@ -3,7 +3,6 @@
 namespace App\Models;
 
 use App\Models\Depoimento;
-use App\Models\Venda;
 use illuminate\Database\Eloquent\Model;
 
 // Classe do Laravel que permite autenticar um usuário
@@ -62,6 +61,7 @@ class Cliente extends Authenticable{
         ];
 
     }
+
 
     public function getAuthPasswordName(): string
     {
