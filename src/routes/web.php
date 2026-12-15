@@ -171,28 +171,28 @@ Route::middleware('auth')->group(function () {
 
 
     
-    // CRUD DEPOIMENTO
+        // CRUD DEPOIMENTO
 
-    // CRUD LINHA DO TEMPO
+        // CRUD LINHA DO TEMPO
 
-    // CRUD NEWSLETTER
+        // CRUD NEWSLETTER
 
-    // CRUD CLIENTE
+        // CRUD CLIENTE
 
-    // CRUD CATEGORIA
-        Route::get('/admin/produtos/categoria', [CategoriaController::class, 'index'])->name('admin.produtos.categoria.index'); // Listar Categoria
-        Route::post('/admin/produtos/categoria', [CategoriaController::class, 'store'])->name('admin.produtos.categoria.store'); //Cadastra o Banner
-        Route::put('/admin/produtos/categoria/{id}', [CategoriaController::class, 'update'])->name('admin.produtos.categoria.update'); //Atualiza o Banner
+        // CRUD CATEGORIA
+            Route::get('/admin/produtos/categoria', [CategoriaController::class, 'index'])->name('admin.produtos.categoria.index'); // Listar Categoria
+            Route::post('/admin/produtos/categoria', [CategoriaController::class, 'store'])->name('admin.produtos.categoria.store'); //Cadastra o Banner
+            Route::put('/admin/produtos/categoria/{id}', [CategoriaController::class, 'update'])->name('admin.produtos.categoria.update'); //Atualiza o Banner
+            
+            Route::patch('/admin/produtos/categoria/{îd}', [CategoriaController::class, 'status'])->name('admin.produtos.categoria.status'); //Ativar e Desativar Banner
         
-        Route::patch('/admin/produtos/categoria/{îd}', [CategoriaController::class, 'status'])->name('admin.produtos.categoria.status'); //Ativar e Desativar Banner
-    
-    // FINAL CRUD CATEGORIA
+        // FINAL CRUD CATEGORIA
+            Route::get('/admin/depoimento', [DepoimentoController::class, 'index'])->name('admin.depoimento.index');
+            Route::get('/admin/linhatempo', [LinhaTempoController::class, 'index'])->name('admin.linhadotempo.index');
+            Route::get('/admin/newsletter', [NewsletterController::class, 'index'])->name('admin.newsletter.index');
+            Route::get('/admin/vendas/cliente', [ClienteController::class, 'index'])->name('admin.vendas.cliente.index');
+    });
+
 });
 
-
-
-Route::get('/admin/depoimento', [DepoimentoController::class, 'index'])->name('admin.depoimento.index');
-Route::get('/admin/linhatempo', [LinhaTempoController::class, 'index'])->name('admin.linhadotempo.index');
-Route::get('/admin/newsletter', [NewsletterController::class, 'index'])->name('admin.newsletter.index');
-Route::get('/admin/vendas/cliente', [ClienteController::class, 'index'])->name('admin.vendas.cliente.index');
 

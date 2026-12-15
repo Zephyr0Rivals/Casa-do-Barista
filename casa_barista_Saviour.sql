@@ -245,13 +245,13 @@ DROP TABLE IF EXISTS `tbl_banner`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `tbl_banner` (
   `id_banner` int NOT NULL AUTO_INCREMENT,
-  `titulo_banner` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `imagem_banner` varchar(65) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `status_banner` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `titulo_banner` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `imagem_banner` varchar(65) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `status_banner` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `data_criacao_banner` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_banner` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_banner`)
-) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -273,12 +273,12 @@ DROP TABLE IF EXISTS `tbl_categoria`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `tbl_categoria` (
   `id_categoria` int NOT NULL AUTO_INCREMENT,
-  `nome_categoria` varchar(30) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `status_categoria` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `nome_categoria` varchar(30) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `status_categoria` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `data_criacao_categoria` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_categoria` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_categoria`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -300,16 +300,16 @@ DROP TABLE IF EXISTS `tbl_cliente`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `tbl_cliente` (
   `id_cliente` int NOT NULL AUTO_INCREMENT,
-  `nome_cliente` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `email_cliente` varchar(80) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `senha_cliente` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `foto_cliente` varchar(65) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `status_cliente` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `nome_cliente` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `email_cliente` varchar(80) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `senha_cliente` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `foto_cliente` varchar(65) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `status_cliente` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `data_criacao_cliente` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_cliente` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_cliente`),
   UNIQUE KEY `email_cliente` (`email_cliente`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -331,16 +331,16 @@ DROP TABLE IF EXISTS `tbl_contato`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `tbl_contato` (
   `id_contato` int NOT NULL AUTO_INCREMENT,
-  `nome_contato` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `email_contato` varchar(80) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `telefone_contato` varchar(14) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `assunto_contato` varchar(7) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `mensagem_contato` text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `status_contato` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `nome_contato` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `email_contato` varchar(80) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `telefone_contato` varchar(14) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `assunto_contato` varchar(7) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `mensagem_contato` text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `status_contato` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `data_criacao_contato` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_contato` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_contato`)
-) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -363,16 +363,16 @@ DROP TABLE IF EXISTS `tbl_depoimento`;
 CREATE TABLE `tbl_depoimento` (
   `id_depoimento` int NOT NULL AUTO_INCREMENT,
   `id_cliente` int NOT NULL,
-  `titulo_depoimento` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `descricao_depoimento` text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `titulo_depoimento` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `descricao_depoimento` text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `nota_depoimento` int NOT NULL,
-  `status_depoimento` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL DEFAULT 'PENDENTE',
+  `status_depoimento` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL DEFAULT 'PENDENTE',
   `data_criacao_depoimento` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_depoimento` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_depoimento`),
   KEY `fk_depoimento_cliente` (`id_cliente`),
   CONSTRAINT `fk_depoimento_cliente` FOREIGN KEY (`id_cliente`) REFERENCES `tbl_cliente` (`id_cliente`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -424,13 +424,13 @@ DROP TABLE IF EXISTS `tbl_galeria`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `tbl_galeria` (
   `id_galeria` int NOT NULL AUTO_INCREMENT,
-  `nome_galeria` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `imagem_galeria` varchar(65) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `status_galeria` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `nome_galeria` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `imagem_galeria` varchar(65) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `status_galeria` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `data_criacao_galeria` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_galeria` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_galeria`)
-) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -452,15 +452,15 @@ DROP TABLE IF EXISTS `tbl_horarios`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `tbl_horarios` (
   `id_horarios` int NOT NULL AUTO_INCREMENT,
-  `dia_semana_horarios` varchar(15) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `dia_semana_horarios` varchar(15) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `hora_abertura_horarios` time NOT NULL,
   `hora_fechamento_horarios` time NOT NULL,
-  `observacao_horarios` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `status_horarios` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `observacao_horarios` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `status_horarios` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `data_criacao_horarios` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_horarios` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_horarios`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -487,7 +487,7 @@ CREATE TABLE `tbl_itens_venda` (
   `qtde_itens_venda` double(6,2) NOT NULL,
   `valor_unit_itens_venda` double(6,2) NOT NULL,
   `subtotal_itens_venda` double(6,2) NOT NULL,
-  `status_itens_venda` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL DEFAULT 'CONFIRMADO',
+  `status_itens_venda` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL DEFAULT 'CONFIRMADO',
   `data_criacao_itens_venda` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_itens_venda` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_itens_venda`),
@@ -495,7 +495,7 @@ CREATE TABLE `tbl_itens_venda` (
   KEY `fk_itens_venda_produto` (`id_produto`),
   CONSTRAINT `fk_itens_venda_produto` FOREIGN KEY (`id_produto`) REFERENCES `tbl_produto` (`id_produto`),
   CONSTRAINT `fk_itens_venda_venda` FOREIGN KEY (`id_venda`) REFERENCES `tbl_venda` (`id_venda`)
-) ENGINE=InnoDB AUTO_INCREMENT=21 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=21 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -517,14 +517,14 @@ DROP TABLE IF EXISTS `tbl_linha_tempo`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `tbl_linha_tempo` (
   `id_linha_tempo` int NOT NULL AUTO_INCREMENT,
-  `titulo_linha_tempo` varchar(30) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `titulo_linha_tempo` varchar(30) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `ano_linha_tempo` date NOT NULL,
-  `descricao_linha_tempo` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `status_linha_tempo` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `descricao_linha_tempo` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `status_linha_tempo` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `data_criacao_linha_tempo` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_linha_tempo` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_linha_tempo`)
-) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -576,13 +576,13 @@ DROP TABLE IF EXISTS `tbl_news`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `tbl_news` (
   `id_news` int NOT NULL AUTO_INCREMENT,
-  `email_news` varchar(80) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `email_news` varchar(80) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `aceite_news` int NOT NULL DEFAULT '1',
   `data_criacao_news` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_news` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_news`),
   UNIQUE KEY `email_news` (`email_news`)
-) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -604,20 +604,20 @@ DROP TABLE IF EXISTS `tbl_produto`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `tbl_produto` (
   `id_produto` int NOT NULL AUTO_INCREMENT,
-  `nome_produto` varchar(30) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `nome_produto` varchar(30) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `id_categoria` int NOT NULL,
-  `descricao_curta_produto` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `descricao_longa_produto` text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci,
+  `descricao_curta_produto` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `descricao_longa_produto` text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci,
   `valor_produto` double(6,2) NOT NULL,
-  `imagem_produto` varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `imagem_produto` varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `destaque_produto` int NOT NULL DEFAULT '0',
-  `status_produto` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `status_produto` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `data_criacao_produto` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_produto` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_produto`),
   KEY `fk_produto_categoria` (`id_categoria`),
   CONSTRAINT `fk_produto_categoria` FOREIGN KEY (`id_categoria`) REFERENCES `tbl_categoria` (`id_categoria`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -639,17 +639,17 @@ DROP TABLE IF EXISTS `tbl_usuarios`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `tbl_usuarios` (
   `id_usuarios` int NOT NULL AUTO_INCREMENT,
-  `nome_usuarios` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `email_usuarios` varchar(80) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `senha_usuarios` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `foto_usuarios` varchar(65) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `nivel_usuarios` varchar(15) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `status_usuarios` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `nome_usuarios` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `email_usuarios` varchar(80) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `senha_usuarios` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `foto_usuarios` varchar(65) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `nivel_usuarios` varchar(15) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
+  `status_usuarios` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL,
   `data_criacao_usuarios` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_usuarios` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_usuarios`),
   UNIQUE KEY `email_usuarios` (`email_usuarios`)
-) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -680,7 +680,7 @@ CREATE TABLE `tbl_usuarios_venda` (
   KEY `fk_usuarios_venda_venda` (`id_venda`),
   CONSTRAINT `fk_usuarios_venda_usuario` FOREIGN KEY (`id_usuario`) REFERENCES `tbl_usuarios` (`id_usuarios`),
   CONSTRAINT `fk_usuarios_venda_venda` FOREIGN KEY (`id_venda`) REFERENCES `tbl_venda` (`id_venda`)
-) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -704,12 +704,12 @@ CREATE TABLE `tbl_venda` (
   `id_venda` int NOT NULL AUTO_INCREMENT,
   `data_hora_venda` datetime NOT NULL,
   `valor_total_venda` double(10,2) NOT NULL,
-  `forma_pagamento_venda` varchar(10) COLLATE utf8mb4_general_ci DEFAULT NULL,
+  `forma_pagamento_venda` varchar(10) COLLATE utf8mb4_general_ci_ci DEFAULT NULL,
   `id_cliente` int DEFAULT NULL,
   `id_local` int DEFAULT NULL,
-  `origem_venda` varchar(10) COLLATE utf8mb4_general_ci NOT NULL DEFAULT 'DASHBOARD',
-  `status_venda` varchar(12) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL DEFAULT 'EM ANDAMENTO',
-  `observacao_venda` varchar(100) COLLATE utf8mb4_general_ci DEFAULT NULL,
+  `origem_venda` varchar(10) COLLATE utf8mb4_general_ci_ci NOT NULL DEFAULT 'DASHBOARD',
+  `status_venda` varchar(12) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci_ci NOT NULL DEFAULT 'EM ANDAMENTO',
+  `observacao_venda` varchar(100) COLLATE utf8mb4_general_ci_ci DEFAULT NULL,
   `data_criacao_venda` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `data_atualizacao_venda` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_venda`),
@@ -717,7 +717,7 @@ CREATE TABLE `tbl_venda` (
   KEY `fk_venda_local` (`id_local`),
   CONSTRAINT `fk_venda_cliente` FOREIGN KEY (`id_cliente`) REFERENCES `tbl_cliente` (`id_cliente`),
   CONSTRAINT `fk_venda_local` FOREIGN KEY (`id_local`) REFERENCES `tbl_local` (`id_local`)
-) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
